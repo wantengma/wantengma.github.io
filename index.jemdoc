@@ -27,13 +27,14 @@ Contact: /wanteng/\[@\]wharton\[DOT\]upenn\[DOT\]edu \n
 == About Me
 
 
-I am a PhD student in Statistics at the Wharton School, University of Pennsylvania. I am fortunate to work with [http://www-stat.wharton.upenn.edu/~tcai/ Prof. T. Tony Cai] and [https://yutingwei.github.io Prof. Yuting Wei]. Previously, I obtained a MPhil in Mathematics from [https://www.math.hkust.edu.hk/ HKUST], advised by [https://www.math.hkust.edu.hk/~madxia/ Prof. Dong Xia]. 
+I am a PhD student in Statistics at the Wharton School, University of Pennsylvania. I am fortunate to work with [http://www-stat.wharton.upenn.edu/~tcai/ Prof. T. Tony Cai] and [https://yutingwei.github.io Prof. Yuting Wei]. Previously, I obtained a MPhil in Mathematics from [https://www.math.hkust.edu.hk/ HKUST], advised by [https://www.sta.cuhk.edu.hk/peoples/dxia/ Prof. Dong Xia]. 
 I received my B.S. in Statistics (with honors) and B.A. in Management Information Systems from Chu Kochen Honors College, [https://www.zju.edu.cn/english/ Zhejiang University]. 
 
 # I also work closely with [https://scholars.cityu.edu.hk/person/lilundu Prof. Lilun Du] (City University of Hong Kong), [http://www.columbia.edu/~my2550/ Prof. Ming Yuan] (Columbia University), and [https://jiashuo3.github.io Prof. Jiashuo Jiang] (HKUST).
 
 === /News/
-# Starting from this fall, I will begin my Ph.D. studies in Statistics at the [https://statistics.wharton.upenn.edu/ Wharton School], [https://www.upenn.edu/ University of Pennsylvania].
+
+
 
 == Research 
 === Research Interests
@@ -45,6 +46,8 @@ I am broadly interested in high-dimensional statistics and online learning. Typi
 # [research.html Find out more].
 === Publications and Preprints
 \* denotes equal contribution.
+. [https://arxiv.org/abs/2609.37189 Corruption-Robust Sparse Linear Contextual Bandits with Knapsack Constraints]. \n
+Yige Wang, Hanyang Li, Yiming Zong, *Wanteng Ma*, and Jiashuo Jiang. \n
 . [https://arxiv.org/abs/2609.26651 Sample-Efficient Multiple Testing with Adaptive Data Collection]. \n
 Zhanran Lin\*, *Wanteng Ma*\*, Zhimei Ren, and Yuting Wei.\n
 . [https://arxiv.org/abs/2512.24669 Nonparametric Bandits with Single-Index Rewards: Optimality and Adaptivity]. \n
