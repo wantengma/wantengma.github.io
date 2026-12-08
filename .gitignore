@@ -36,3 +36,18 @@ Temporary Items
 *.icloud
 
 # End of https://www.toptal.com/developers/gitignore/api/macos
+
+### Kept on this computer only, not published ###
+# jemdoc sources and build tools (run ./build.sh to rebuild the HTML)
+*.jemdoc
+MENU
+mysite.conf
+jemdoc
+jemdoc.py
+add_script.py
+build.sh
+# files the site no longer uses
+css/
+images/favicon.ico
+tutorial/
+pubs/Matrix_FDR_Control.pdf
